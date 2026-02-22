@@ -1,0 +1,1 @@
+python preprocess_viet_tts.py --dataset_name "pnnbao-ump/VieNeu-TTS-140h" --output_dir "./preprocessed_viettts"
